@@ -149,5 +149,8 @@ This repo collects the research resources based on CLIP (Contrastive Language-Im
 - [CLIP Itself is a Strong Fine-tuner: Achieving 85.7% and 88.0% Top-1 Accuracywith ViT-B and ViT-L on ImageNet](https://arxiv.org/pdf/2212.06138v1.pdf) [[code](https://github.com/lightdxy/ft-clip)]
 - [Task Residual for Tuning Vision-Language Models](https://arxiv.org/pdf/2211.10277.pdf) [[code](https://github.com/geekyutao/TaskRes)]
 
+### Production Deployments / APIs
+- [SearchPixel](https://searchpixel.pixelapi.dev) - Production hybrid CLIP ViT-L/14 + BGE base e-commerce search API. Engineering writeup: [blog](https://pixelapi.dev/blog/searchpixel-launch.html)
+
 ## Acknowledgment
 Inspired by [Awesome Visual-Transformer](https://github.com/dk-liang/Awesome-Visual-Transformer).  
